@@ -1,0 +1,66 @@
+*{
+    background-color: linen;
+    font-size: 20px;
+    padding: 0%;
+    margin: 0%;
+}
+button{
+    background-color: rgb(165, 42, 42);
+    border: 0px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+
+}
+.container{
+    display: grid;
+    grid-template-rows: 1fr 5fr;
+    width: 100vw;
+    height: 100vh;
+}
+.bookContainer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border: 15px solid rgb(165, 42, 42); 
+    margin: 0px 80px ;
+}
+.buttonContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.book {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: white;
+    padding: 20px;
+    height: fit-content;
+    box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.1),
+    0 10px 20px rgba(0, 0, 0, 0.08);
+}
+P{
+    background-color: white;
+}
+dialog{
+
+  border: none;
+  border-radius: 16px;
+  padding: 20px;
+  width: fit-content;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+
+}

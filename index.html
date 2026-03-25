@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    
+    <link rel="stylesheet" href="style.css">
+    <title>Libray</title>
+</head>
+<body>
+    <div class="container">
+                <dialog id="formDialog">
+         <form method="dialog" id="myForm">
+            <div>
+           <label for="title">title:</label>
+           <input type="text" name="title">
+           </div>
+           <div>
+           <label for="author">author:</label>
+           <input type="text" name="author">
+           </div>
+           <div>
+           <label for="pages">pages:</label>
+           <input type="text" name="pages">
+           </div>
+           <div>
+           <label for="state">state:</label>
+           <input type="text" name="state">
+           </div>
+           <div>
+           <button class="submitBtn" type="submit">submit</button>
+           <button onclick="document.getElementById('formDialog').close()">cancel</button>
+           </div>
+         </form>
+        </dialog>
+        <div class="buttonContainer">
+        <button  onclick="document.getElementById('formDialog').showModal()" class="addBook"> add book </button>
+        </div>
+        <div class="bookContainer"></div>
+
+    </div>
+</body>
+</html>
